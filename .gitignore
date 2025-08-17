@@ -1,0 +1,57 @@
+# فایل‌های پایتون
+__pycache__/
+*.py[cod]
+*$py.class
+
+# محیط‌های مجازی
+venv/
+env/
+.venv/
+
+# فایل‌های IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# فایل‌های لاگ
+logs/
+*.log
+
+# فایل‌های سیستمی
+.DS_Store
+Thumbs.db
+
+# فایل‌های پیکربندی محلی
+config.json
+local_settings.py
+
+# فایل‌های کامپایل شده
+*.so
+*.dll
+
+# فایل‌های تولید شده توسط کاربر
+*.sqlite3
+*.db
+
+# فایل‌های نصب پایتون
+*.egg-info/
+dist/
+build/
+
+# فایل‌های کش
+*.cache
+.pytest_cache/
+
+# فایل‌های موقت
+*.tmp
+*.temp
+
+# فایل‌های حساس
+secrets.py
+credentials.json
+*.key
+*.pem
+
+# فایل‌های تصویر و دارایی‌های موقت
+assets/temp/
